@@ -1,4 +1,3 @@
-# Texture Pack
 Texture packs allows you to override the games default textures, and replace them with your own.
 Maybe you don't like the default ore texture? or maybe the zombie is too scary? either way, texture packs are the way 
 to go!
