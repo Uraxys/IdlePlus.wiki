@@ -1,3 +1,4 @@
+# Texture Pack
 Texture packs allows you to override the games default textures, and replace them with your own.
 Maybe you don't like the default ore texture? or maybe the zombie is too scary? either way, texture packs are the way 
 to go!
@@ -40,6 +41,9 @@ system is updated with new features or changes. **This field is required.**
 
 Now that you have the metadata file, you can start adding textures to the texture pack, currently there are two types
 of textures you can replace, items and combat enemies, and more will be added in the future.
+
+An example texture pack can be downloaded from release [v1.2.0](https://github.com/Uraxys/IdlePlus/releases/tag/v1.2.0)
+(the file called `example-texture-pack.zip`), or it can be viewed on GitHub [here](https://github.com/Uraxys/IdlePlus/tree/v1.2.0/ExampleTexturePack).
 
 > [!WARNING]
 > Textures larger than 2048x2048 aren't supported and won't be loaded.
