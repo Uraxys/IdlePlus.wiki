@@ -75,7 +75,8 @@ The result should be `<YOUR TEXTURE PACK>/tasks/combat/haunted_graveyard/zombie.
 
 > [!TIP]
 > Due to how the game handles combat texture, it's recommend to keep the texture size the same on each axis, meaning
-> the width should match the height, if it doesn't, the texture will be stretched and look weird.
+> the width should match the height, if it doesn't, the texture will be stretched and look weird. The recommended size
+> is 256x256, but there is nothing stopping you from going all the way up to 2048x2048.
 
 > [!TIP]
 > You can find a list of internal combat task names and their zone by checking out [this](https://github.com/Uraxys/IdlePlus/blob/master/ExampleTexturePack/tasks/combat/info.txt) file.
